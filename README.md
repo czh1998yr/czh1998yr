@@ -8,7 +8,7 @@
 
 博客在 [mrhai.tech](https://mrhai.tech)，偶尔写点东西。
 
-<img src="cat-scene2.png" alt="小一" width="100%" />
+<img src="cat-scene5.png" alt="小一" width="100%" />
 
 <img src="footer5.svg" width="100%" />
 
