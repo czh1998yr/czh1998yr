@@ -10,6 +10,6 @@
 
 <img src="https://skillicons.dev/icons?i=vue,ts,js,vite,electron,nodejs,python&perline=7" alt="Tech Stack" height="36" />
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:818cf8,100:38bdf8&height=90&section=footer" width="100%" />
+<img src="footer.svg" width="100%" />
 
 </div>
