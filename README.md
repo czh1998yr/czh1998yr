@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="logo-dark6.svg"><img src="logo-light6.svg" alt="遇见更好的自己" width="260"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="logo-dark6.svg"><img src="logo-light7.svg" alt="遇见更好的自己" width="260"></picture>
 
 写前端的，其他也会一点。喜欢乱折腾。
 
@@ -8,6 +8,6 @@
 
 博客在 [mrhai.tech](https://mrhai.tech)，偶尔写点东西。
 
-<img src="cat-scene2.svg" alt="小一" width="100%" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="cat-scene2.svg"><img src="cat-scene-light.svg" alt="小一" width="100%"></picture>
 
 </div>
