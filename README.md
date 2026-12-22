@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="logo-dark3.svg"><img src="logo-light3.svg" alt="遇见更好的自己" width="260"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="logo-dark4.svg"><img src="logo-light4.svg" alt="遇见更好的自己" width="260"></picture>
 
 写前端的，其他也会一点。喜欢乱折腾。
 
