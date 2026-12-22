@@ -4,6 +4,8 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=4F46E5&center=true&vCenter=true&width=560&lines=Frontend+Developer+%7C+Vue+%E2%9C%A8;Building+tools+that+make+work+easier;Open+source+contributor" alt="Typing SVG" /></a>
 
+<p align="center"><i>保持理智，相信未来</i></p>
+
 </div>
 
 ## 👋 About Me
