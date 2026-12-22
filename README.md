@@ -8,6 +8,8 @@
 
 博客在 [mrhai.tech](https://mrhai.tech)，偶尔写点东西。
 
-<img src="https://skillicons.dev/icons?i=vue,ts,js,vite,electron,nodejs,python&perline=7" alt="Tech Stack" />
+<img src="https://skillicons.dev/icons?i=vue,ts,js,vite,electron,nodejs,python&perline=7" alt="Tech Stack" height="36" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,100:0f172a&height=120&section=footer" width="100%" />
 
 </div>
