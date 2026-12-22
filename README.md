@@ -10,10 +10,6 @@
 
 <img src="https://skillicons.dev/icons?i=vue,ts,js,vite,electron,nodejs,python&perline=7" alt="Tech Stack" />
 
-<sub>你是第 👇 位访客</sub>
-
-<img src="https://count.getloli.com/get/@czh1998yr?theme=morden-num" alt="Visitor Counter" />
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:4F46E5&height=90&section=footer" width="100%" />
 
 </div>
