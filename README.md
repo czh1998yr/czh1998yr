@@ -8,8 +8,6 @@
 
 博客在 [mrhai.tech](https://mrhai.tech)，偶尔写点东西。
 
-<sub>Vue · TypeScript · JavaScript · Vite · Electron · Node.js · Python</sub>
-
 <img src="footer5.svg" width="100%" />
 
 </div>
