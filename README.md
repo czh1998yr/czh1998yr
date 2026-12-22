@@ -8,6 +8,8 @@
 
 博客在 [mrhai.tech](https://mrhai.tech)，偶尔写点东西。
 
+<img src="scene.svg" width="100%" />
+
 <img src="footer5.svg" width="100%" />
 
 </div>
