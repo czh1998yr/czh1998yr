@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="logo-dark4.svg"><img src="logo-light4.svg" alt="遇见更好的自己" width="260"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="logo-dark5.svg"><img src="logo-light5.svg" alt="遇见更好的自己" width="260"></picture>
 
 写前端的，其他也会一点。喜欢乱折腾。
 
@@ -10,6 +10,6 @@
 
 <img src="https://skillicons.dev/icons?i=vue,ts,js,vite,electron,nodejs,python&perline=7" alt="Tech Stack" height="36" />
 
-<img src="footer.svg" width="100%" />
+<img src="footer2.svg" width="100%" />
 
 </div>
