@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=180&section=header&text=%E6%B5%B7%E5%85%88%E7%94%9F&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer&descAlignY=58&descSize=18" width="100%" />
-
-<p align="center"><i>保持理智，相信未来</i></p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=180&section=header&text=%E6%B5%B7%E5%85%88%E7%94%9F&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=%E4%BF%9D%E6%8C%81%E7%90%86%E6%99%BA%EF%BC%8C%E7%9B%B8%E4%BF%A1%E6%9C%AA%E6%9D%A5&descAlignY=58&descSize=18" width="100%" />
 
 写前端的，其他也会一点。喜欢乱折腾。
 
