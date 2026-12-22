@@ -8,7 +8,7 @@
 
 博客在 [mrhai.tech](https://mrhai.tech)，偶尔写点东西。
 
-<img src="https://skillicons.dev/icons?i=vue,ts,js,vite,electron,nodejs,python&perline=7" alt="Tech Stack" height="36" />
+<sub>Vue · TypeScript · JavaScript · Vite · Electron · Node.js · Python</sub>
 
 <img src="footer5.svg" width="100%" />
 
