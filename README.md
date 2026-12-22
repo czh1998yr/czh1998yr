@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=220&section=header&text=%E6%B5%B7%E5%85%88%E7%94%9F&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=%E4%BF%9D%E6%8C%81%E7%90%86%E6%99%BA%EF%BC%8C%E7%9B%B8%E4%BF%A1%E6%9C%AA%E6%9D%A5&descAlignY=64&descSize=15" width="100%" />
+<img src="logo.svg" alt="海先生" width="320" />
 
 写前端的，其他也会一点。喜欢乱折腾。
 
