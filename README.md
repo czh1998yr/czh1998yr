@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner8.svg" alt="海先生" width="100%" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="logo-dark.svg"><img src="logo-light.svg" alt="遇见更好的自己" width="340"></picture>
 
 写前端的，其他也会一点。喜欢乱折腾。
 
