@@ -10,6 +10,6 @@
 
 <img src="https://skillicons.dev/icons?i=vue,ts,js,vite,electron,nodejs,python&perline=7" alt="Tech Stack" height="36" />
 
-<img src="footer3.svg" width="100%" />
+<img src="footer4.svg" width="100%" />
 
 </div>
