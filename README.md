@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner6.svg" alt="海先生" width="100%" />
+<img src="banner7.svg" alt="海先生" width="100%" />
 
 写前端的，其他也会一点。喜欢乱折腾。
 
