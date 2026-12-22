@@ -8,6 +8,6 @@
 
 博客在 [mrhai.tech](https://mrhai.tech)，偶尔写点东西。
 
-<img src="cat-scene.svg" alt="小一" width="100%" />
+<img src="cat-scene2.svg" alt="小一" width="100%" />
 
 </div>
