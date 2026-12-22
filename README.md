@@ -27,12 +27,7 @@
 
 ## 🤝 Open Source Contributions
 
-参与过一些开源项目：
-
-- **MallChatWeb** — [#112](https://github.com/Evansy/MallChatWeb/pull/112) 未登录时不显示好友选项 · [#86](https://github.com/Evansy/MallChatWeb/pull/86) 修复图片下载问题（均已合并）
-- **tabGo** — Edge 标签页分组扩展，启动配置优化 PR 已合并
-- **ai-elements-vue** — [#84](https://github.com/vuepont/ai-elements-vue/pull/84) 修复属性重复绑定
-- 也在 vant、element、electron-vite、sub2api 等项目里提过 Issue 和反馈
+参与过一些开源项目：MallChatWeb、tabGo、ai-elements-vue，也在 vant、element、electron-vite、sub2api 等项目里提过 Issue 和反馈。
 
 <div align="center">
 
