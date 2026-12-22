@@ -8,7 +8,7 @@
 
 博客在 [mrhai.tech](https://mrhai.tech)，偶尔写点东西。
 
-<img src="scene2.svg" width="100%" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="cat-dark.webp"><img src="cat-light.webp" alt="小一" width="100%"></picture>
 
 <img src="footer5.svg" width="100%" />
 
